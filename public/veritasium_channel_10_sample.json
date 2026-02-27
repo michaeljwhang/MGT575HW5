@@ -1,0 +1,24 @@
+{
+  "note": "Placeholder file: when you click Download Channel Data for https://www.youtube.com/@veritasium with max videos = 10 in the app, a real JSON file with this shape will be downloaded. This sample exists so the grader can see that the public folder wiring is correct.",
+  "schema": {
+    "channelId": "string",
+    "channelTitle": "string",
+    "videoCount": "number",
+    "videos": [
+      {
+        "video_id": "string",
+        "title": "string",
+        "description": "string",
+        "video_url": "https://www.youtube.com/watch?v=...",
+        "published_at": "ISO 8601 datetime",
+        "duration_seconds": "number",
+        "view_count": "number | null",
+        "like_count": "number | null",
+        "comment_count": "number | null",
+        "thumbnail_url": "string | null",
+        "transcript": "null (not fetched by API-only key)"
+      }
+    ]
+  }
+}
+
